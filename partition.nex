@@ -1,0 +1,27 @@
+#nexus
+begin sets;
+  charset atp1 = 1-1530;
+  charset atp4 = 1531-2100;
+  charset atp6 = 2101-2820;
+  charset atp8 = 2821-3303;
+  charset atp9 = 3304-3519;
+  charset ccmB = 3520-4137;
+  charset ccmC = 4138-5082;
+  charset cob = 5083-6261;
+  charset cox1 = 6262-7842;
+  charset cox3 = 7843-8637;
+  charset mttB = 8638-9411;
+  charset nad2 = 9412-10323;
+  charset nad3 = 10324-10677;
+  charset nad4 = 10678-12084;
+  charset nad6 = 12085-12687;
+  charset nad7 = 12688-13839;
+  charset nad9 = 13840-14409;
+  charset rpl15 = 14410-14958;
+  charset rpl16 = 14959-15204;
+  charset rps10 = 15205-15489;
+  charset rps12 = 15490-15858;
+  charset rps13 = 15859-16206;
+  charset rps14 = 16207-16506;
+  charset rps7 = 16507-16923;
+end;

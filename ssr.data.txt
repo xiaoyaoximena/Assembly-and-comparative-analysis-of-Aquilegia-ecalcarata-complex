@@ -1,0 +1,7 @@
+type	Akan	AecaA	AecaB	Ayan	Ayab
+Monomeric	29	30	34	25	27
+Dimeric	36	36	28	25	31
+Trimeric	20	20	21	19	19
+Tetrameric	81	81	75	52	76
+Pentameric	0	0	1	1	5
+Hexameric	2	2	2	2	2
